@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "US499F3F5T.com.oshiroom.oshiRoom",
+        "paths": ["/nfc-demo", "/nfc-demo/*"]
+      }
+    ]
+  }
+}
